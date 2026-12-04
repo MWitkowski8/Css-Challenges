@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+        height: 100vh;
+        margin: 0 auto;
+        background: purple;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+
+        #outer {
+        position: relative;
+        width: 220pt;
+        height: 91pt;
+        background: yellow;
+        border-radius: 50pt;
+        
+        }
+
+        #circle {
+        position: relative;
+        width: 60pt;
+        height: 60pt;
+        border-radius: 50%;
+        background: purple;
+        left: 15pt;
+        top: 15pt;
+        
+
+        #moon {
+        position: absolute;
+        width: 25pt;
+        height: 25pt;
+        border-radius: 50%;
+        box-shadow: -8pt 6pt yellow;
+        bottom: 24pt;
+        left: 25pt;
+        }
+}
+
+
+
+    
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="circle">
+            <div id="moon"></div>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    body {
+    margin: 0 auto;
+    background: blue;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .container {
+    width: 150pt;
+    height: 150pt;
+    position: relative;
+    }
+
+    .container div {
+    position: absolute;
+    }
+
+    #center {
+    width: 50pt;
+    height: 50pt;
+    top: 50pt;
+    left: 50pt;
+    background: blue;
+    }
+
+    #left {
+    width: 50pt;
+    height: 100pt;
+    top: 0pt;
+    left: 0pt;
+    background: white;
+    border-radius: 50pt 0pt 0pt 50pt;
+    }
+
+    #right {
+    width: 50pt;
+    height: 100pt;
+    top: 50pt;
+    left: 100pt;
+    background: white;
+    border-radius: 0pt 50pt 50pt 0pt;
+    }
+
+    #top {
+    width: 100pt;
+    height: 50pt;
+    top: 0pt;
+    left: 50pt;
+    background: white;
+    border-radius: 50pt 50pt 0pt 0pt;
+    }
+
+    #bottom {
+    width: 100pt;
+    height: 50pt;
+    top: 100pt;
+    left: 0pt;
+    background: white;
+    border-radius: 0pt 0pt 50pt 50pt;
+    }
+
+</style>
+</head>
+<body>
+    <section class="container">
+        <div id="left"></div>
+        <div id="top"></div>
+        <div id="center"></div>
+        <div id="bottom"></div>
+        <div id="right"></div>
+    </section>
+
+</body>
+</html> 
